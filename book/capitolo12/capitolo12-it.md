@@ -50,6 +50,9 @@ Nonostante i suoi numerosi vantaggi, l'AI solleva importanti questioni etiche e 
 - **GitHub**: Una piattaforma per la condivisione di codice e progetti open-source, con repository di modelli di AI e strumenti di sviluppo.  
   **Esempio**: Esplora progetti open-source per imparare da esempi reali.
 
+- [BotsTest – Valutare i modelli visione-linguaggio-azione](https://botstest.com/it/roadmaps/research/vla-model-evaluation/)
+  **Esempio**: confronta il comportamento di due modelli nello stesso compito robotico e documenta i casi in cui falliscono.
+
 ### **12.4 Fonti Usate per la Creazione di queste Slide**
 
 #### **12.4.1 Risorse Online**
